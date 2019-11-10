@@ -1,5 +1,4 @@
 E-R Diagram & DB Schema
 
 
- 
-!https://github.com/rezwanashama/CSE327.5_SERIESIFY/blob/master/ii.png(e-r and db schema)!
+!https://github.com/rezwanashama/CSE327.5_SERIESIFY/blob/master/ii.png!
